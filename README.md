@@ -1,2 +1,2 @@
-# cuedeck-releases
+# leurcast-releases
 CueDeck available releases
